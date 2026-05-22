@@ -1,0 +1,24 @@
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Firebase service account — NEVER commit this
+*serviceAccountKey.json
+*.json.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Vite
+frontend/dist/
+
+# OS
+.DS_Store

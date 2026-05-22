@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\leesk\\\\comm-app\\\\backend\\\\prompts\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\leesk\\\\comm-app\\\\frontend\\\\src\\\\components\")",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\leesk\\\\comm-app\\\\orchestrator.py\" \"c:\\\\Users\\\\leesk\\\\comm-app\\\\backend\\\\orchestrator.py\")",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\leesk\\\\comm-app\\\\diagnostic_analyzer.py\" \"c:\\\\Users\\\\leesk\\\\comm-app\\\\backend\\\\prompts\\\\diagnostic_analyzer.py\")",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\leesk\\\\comm-app\\\\scenario_generator.py\" \"c:\\\\Users\\\\leesk\\\\comm-app\\\\backend\\\\prompts\\\\scenario_generator.py\")",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\leesk\\\\comm-app\\\\scorer.py\" \"c:\\\\Users\\\\leesk\\\\comm-app\\\\backend\\\\prompts\\\\scorer.py\")",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\leesk\\\\comm-app\\\\summary_updater.py\" \"c:\\\\Users\\\\leesk\\\\comm-app\\\\backend\\\\prompts\\\\summary_updater.py\")"
+    ]
+  }
+}
